@@ -36,7 +36,7 @@ const Login = () => {
                   <input type="checkbox" className="m" />
                   <span className="ml-1">Remmember</span>
                   
-                  <a href="" className="pl-40 font-bold  text-orange-400 hover:underline cursor-pointer ">
+                  <a href="" className="pl-40  text-orange-400 hover:underline cursor-pointer ">
                     Forget password?
                   </a>
                 </div>
@@ -57,7 +57,7 @@ const Login = () => {
 
               <div className=" mt-7">
                 <a
-                  href="/forgot-password"
+                  href=""
                   className=" text-orange-400 font-bold hover:underline cursor-pointer"
                 >
                  Create an account

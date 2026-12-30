@@ -1,76 +1,99 @@
 import CravingfoodTabl from "../assets/CravingfoodTabl.webp";
 
-
 const Register = () => {
   return (
     <>
-    <div className="h-[90vh] w-full  relative">
-            <img
-              src={CravingfoodTabl}
-              alt="food"
-              className="h-full w-full object-cover"
-            />
-    
-            <div className=" absolute h-full w-full top-0  flex justify-center items-center border-2">
-              <div className=" h-[89vh] w-7xl border flex justify-end">
-                <div className="bg-white h-full w-[65vh] rounded-xl flex flex-col items-center rounded-1xl  border">
-                  <h1 className="font-bold border mt-4 text-3xl">
-                    Create Account
-                  </h1>
-    
-                  <p className="p-2">Join us as a Customer, Restaurant, or Rider</p>
-    
-                  <form className=" flex flex-col border ">
-                    <label className="py-2">Email</label>
-                    <input
-                      type="text"
-                      placeholder="Entre your name"
-                      className="bg-white border  border-gray-300 focus:border- focus:outline-orange-400 rounded py-2 px-4 w-full"
-                    />
-                    <label className="py-2">Password</label>
-                    <input
-                      type="password"
-                      placeholder="Entre your password"
-                      className="bg-white border  border-gray-300  focus:outline-orange-400  rounded py-2 px-4 w-full"
-                    />
-    
-                    <div className=" w-full mt-4">
-                      <input type="checkbox" className="m" />
-                      <span className="ml-1">Remmember</span>
-                      
-                      <a href="" className="pl-40 font-bold  text-orange-400 hover:underline cursor-pointer ">
-                        Forget password?
+      <div className="h-[90vh] w-full  relative">
+        <img
+          src={CravingfoodTabl}
+          alt="food"
+          className="h-full w-full object-cover"
+        />
+
+        <div className=" absolute h-full w-full top-0  flex justify-center items-center">
+          <div className=" h-[89vh] w-7xl flex justify-end">
+            <div className="bg-white h-full w-[65vh] rounded-xl flex flex-col items-center rounded-1xl ">
+              <h1 className="font-bold mt-4 text-3xl text-orange-400">
+                Create Account
+              </h1>
+
+              <p className="p-2">Join us as a Customer, Restaurant, or Rider</p>
+
+              <form className=" flex flex-col w-full px-8 ">
+                <label className="py-2">Register As:</label>
+                <div className=" flex gap-4">
+                  <input type="Radio" name="role" />
+                  <span className="text-gray-700">Customer</span>
+                  <input type="Radio" name="role" />
+                  <span className="text-gray-700">restaurant</span>
+                  <input type="Radio" name="role" />
+                  <span className="text-gray-700">Rider</span>
+                </div>
+                <div className="flex flex-col py-4 gap-5">
+                  <input
+                    type="text"
+                    placeholder="Entre your full Name"
+                    className="border border-gray-400 p-2 rounded focus:outline-orange-500 "
+                  />
+                  <input
+                    type="text"
+                    placeholder="Entre your full email"
+                    className="border  border-gray-400 p-2 rounded  focus:outline-orange-500"
+                  />
+                  <input
+                    type="text"
+                    placeholder="Entre your phone number"
+                    className="border  border-gray-400 p-2 rounded  focus:outline-orange-500"
+                  />
+                  <input
+                    type="text"
+                    placeholder="Entre your password"
+                    className="border  border-gray-400 p-2 rounded  focus:outline-orange-500"
+                  />
+                  <input
+                    type="text"
+                    placeholder="Confirm password"
+                    className="border  border-gray-400 p-2 rounded  focus:outline-orange-500"
+                  />
+                </div>
+                <div className="flex flex-col gap-3">
+                  <div className=" w-full">
+                    <input type="checkbox" className="m" />
+                    <span className="ml-1 text-gray-600 ">
+                      I agree to the{" "}
+                      <a
+                        href=""
+                        className="text-orange-400 hover:underline cursor-pointer"
+                      >
+                        terms and condition{" "}
                       </a>
-                    </div>
-    
-                    <button className=" bg-amber-600 rounded mt-5 py-3 text-white font-bold">
-                      Login
-                    </button>
-                  </form>
-                  <div className="flex items-center w-85 gap-3 mt-5 ">
-                    <span className="w-20 border-t border-gray-300"></span>
-    
-                    <p className="text-gray-500 whitespace-nowrap">
-                      Don't have an account?
-                    </p>
-    
-                    <span className="w-20 border-t border-gray-300"></span>
+                    </span>
                   </div>
-    
-                  <div className=" mt-7">
-                    <a
-                      href="/forgot-password"
-                      className=" text-orange-400 font-bold hover:underline cursor-pointer"
-                    >
-                     Create an account
-                    </a>
+                  <div className="">
+                    <button className=" w-full gap-4  bg-amber-600 rounded p-4 py-3 text-white font-bold">
+                      Register
+                    </button>
+                  </div>
+
+                  <div className=" text-center">
+                    <p className=" text-gray-700">
+                      Already register? 
+                      <a
+                        href=""
+                        className="text-orange-400 hover:underline cursor-pointer"
+                      >
+                        <span className="p-1 ">Login here</span>
+                      </a>
+                    </p>
                   </div>
                 </div>
-              </div>
+              </form>
             </div>
           </div>
+        </div>
+      </div>
     </>
-  )
-}
+  );
+};
 
-export default Register
+export default Register;
